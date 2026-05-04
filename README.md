@@ -1,2 +1,2 @@
-# -ris_DataSet
+# Iris_DataSet
 İris dataseti üzerinde GridSearchCv ,RandomSearchCv, BayesSearchCv karşılaştırması . Bunların confisuon matrixinin çizimi .
